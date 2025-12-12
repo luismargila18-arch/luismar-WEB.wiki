@@ -1,4 +1,4 @@
-<h1>Welcome to the luismar-WEB Pagina!</h1>
+<h1> Pagina WEB de luismar </h1>
 <h2>Tu espacio de aprendiaje tecnico</h2>
 <h3>Explora, crea y comparte</h3>
 <p>Este sitio esta diseñado para mostrar proyectos educativos, tecnicos y sociales. desarrollados por luismar.</p>
