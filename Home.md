@@ -7,7 +7,7 @@
   <li> proyectos tecnicos</li>
 </ul>
 <a hhref="https://github.com/luismargila18-arch/luismar-WEB" target="_blank">Ver repositorio en GitHub</a>
-<img src="https//C:\Users\VIT\Downloads\imagen luismar.jpg" alt="Bienvenida a Luismar-WEB" width="400">
+<img src="C:\Users\VIT\Downloads\imagen luismar.jpg" alt="Bienvenida a Luismar-WEB" width="400">
 <hr>
 <footer>
   <p>2025 Luismar-WEB. todos los derechos reservados.</p>
