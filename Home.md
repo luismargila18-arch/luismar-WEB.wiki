@@ -12,13 +12,3 @@
 <footer>
   <p>2025 Luismar-WEB. todos los derechos reservados.</p>
 <footer>
-body
-{
-  blackground-color: #f9f9f9;
-  font-family: #333
-  padding: 40px;
-}
-h1
-{
-  color: #0077cc;
-}****
